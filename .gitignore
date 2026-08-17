@@ -1,0 +1,22 @@
+# Generated reports contain hostnames, process lists, network endpoints
+# and battery serials. Never commit them.
+*.txt
+*.csv
+*.log
+*.ips
+mac-sleepcheck-*
+mac-hotspot-*
+display-audit-*
+fp-ws-audit-*
+io-hunt-*
+log-spam-*
+power-breakdown-*
+wd-remove-*
+sleep-recent-*
+_*_backup/
+_dsstore_backup/
+_windowserver_backup/
+
+.DS_Store
+*.bak
+*.swp
